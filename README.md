@@ -1,40 +1,38 @@
-# Slide Pro Fikri v2 — Visual Transformation
+# Slide Pro Fikri v3 — Visual Transformation + AI Icon Studio
 
-**Turn amateur, cluttered slides into convincing, designer-led, editable PowerPoint presentations.** v2's default is a visual makeover, not a theme change or a generic template.
+**Turn amateur slides into a polished, editable designer-led PowerPoint.** New in v3: original, custom AI-generated icons tailored to your presentation's visual language, with transparent cutouts and real PPTX embedding.
 
-[Download the complete v2 skill](Slide_Pro_Fikri_v2.zip) · [Read the v2 workflow](SKILL-v2.md) · [Verification](VERIFICATION-v2.md)
+[Download v3 complete skill](Slide_Pro_Fikri_v3.zip) · [Read v3 skill](SKILL-v3.md) · [AI Icon Studio workflow](AI-Icon-Studio.md) · [Verification](VERIFICATION-v3.md)
 
-![Slide Pro Fikri v2 transformation demonstration](before-after-v2.png)
+![Original generic AI-generated icon family](ai-icon-atlas-preview.png)
 
 ## How to use
 
-Download and unzip [Slide_Pro_Fikri_v2.zip](Slide_Pro_Fikri_v2.zip). Copy the full `slide-pro-fikri/skills/slide-pro-fikri` directory into your preferred agent's skills directory (for Codex, typically `~/.codex/skills/slide-pro-fikri`). The archive contains the skill, references, audit/compare/render tools, sample deck and source code.
+Download and unzip the [complete v3 package](Slide_Pro_Fikri_v3.zip). Copy the full `slide-pro-fikri/skills/slide-pro-fikri` directory into your agent's skills directory (Codex usually `~/.codex/skills/slide-pro-fikri`). The full package also includes the original independent workflow, pinned MIT [Custom Icons Skill](https://github.com/JKc66/custom-icons-skill), license, tools, examples and validation scripts.
 
-Prompt: **Use $slide-pro-fikri. Transform this amateur deck into a premium presentation. Make the visual argument stronger, not just fonts and colors. Preserve every number, qualification, logo and speaker note, keep the text and charts editable, and show the final PPTX and before/after comparison.**
+> Use $slide-pro-fikri. Transform this amateur deck into a designer-quality presentation. Create high-quality original AI-generated icons as a cohesive visual family, embed them as individual picture objects, preserve all source facts, logos, speaker notes and chart data, keep text and charts editable, and show a rendered before/after comparison.
 
-## What v2 does
+## What's new
 
-1. Inspect the source and map exact facts, charts, notes and visual problems.
-2. Art-direct a genuinely different composition for the audience and subject, using the right visual hierarchy for each slide.
-3. Rebuild native editable slides, rather than placing the whole slide as a static image. Prefer a suitable reviewed PPT Master route or bespoke native authoring for complex makeovers.
-4. Render every slide, inspect before/after, and repeat visual corrections. Structural and content gates catch lost text, changed data and notes; no automated score is a substitute for design judgment.
-5. Deliver editable PPTX and useful preview while keeping private source documents private.
+- Semantic icon mapping and consistent visual art direction from the supplied deck.
+- Real generation through the host's [official imagegen skill](https://github.com/openai/skills/blob/main/skills/.system/imagegen/SKILL.md).
+- Transparent icon atlas slicing, trimming, normalization, PNG embedding and accessibility descriptions. The included helper prepares existing generated images; it does not itself generate images.
+- Optionally use the pinned Custom Icons Skill for raster/vector format routing and asset validation.
+- Bespoke visual transformation, native editable PowerPoint and strict content/render QA from v2 remain.
 
-## Verified synthetic sample
+## Verified examples
 
-- [Before PPTX](transformation-before-v2.pptx) · [After PPTX](transformation-demo-v2.pptx) · [Comparison](before-after-v2.png)
-- Four slides rendered, visually inspected, with all source text, native chart data and speaker notes preserved. A negative test changing a source number was correctly rejected.
-- Optional PPT Master v8.5.2 source is pinned; its attribution check passed and preflight identified missing dependencies in the test environment. The demo was created using the bespoke native fallback, not by claiming to have tested the upstream renderer.
+16 original 3D navy-and-gold icons were generated and independently validated: 512×512 transparent PNGs with matching canvases. The workflow was applied to a real 14-slide deck; all 14 rendered, 2 native charts and 14 speaker notes retained, and strict visual-only comparison against the previous makeover passed. That private deck is **not** in the repo.
 
-## Original source and version history
+![Earlier v2 synthetic transformation](before-after-v2.png)
 
-[Slide_Pro_Fikri_v2.bundle](Slide_Pro_Fikri_v2.bundle) preserves the original Git history and all six pinned upstream Gitlinks. The GitHub web-uploaded distribution branch contains the downloadable archive and bundle; to view or edit the complete original source tree as a Git checkout:
+[v2 before PPTX](transformation-before-v2.pptx) · [v2 after PPTX](transformation-demo-v2.pptx) · [v2 archive](Slide_Pro_Fikri_v2.zip) · [v1 archive](Slide_Pro_Fikri.zip).
 
+## Full source
+
+[Git bundle v3](Slide_Pro_Fikri_v3.bundle) retains original history and seven pinned upstream Gitlinks. The browser-distributed archive includes the complete authored skill plus vendored MIT custom-icons source and license. Use:
 ```sh
-git clone Slide_Pro_Fikri_v2.bundle slide-pro-fikri
+git clone Slide_Pro_Fikri_v3.bundle slide-pro-fikri
 cd slide-pro-fikri
-# Optional, after reviewing licenses and dependencies:
-git submodule update --init --depth 1 upstream/ppt-master
 ```
-
-The upstream sources are independently owned and licensed. [Pinned source list](upstreams.json) · [Upstream roles](UPSTREAMS.md). No blanket upstream installation or external image API is required to use the skill instructions or local sample. The original [v1 archive](Slide_Pro_Fikri.zip) and [v1 demo](slide-pro-fikri-demo.pptx) remain available.
+[Pinned upstreams](upstreams.json) · [Upstream roles](UPSTREAMS.md). No blanket third-party install or API key required for local normalization or validation; actual generation requires a capable host image tool.
