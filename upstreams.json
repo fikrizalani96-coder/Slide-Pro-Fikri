@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {"name":"awesome-codex-ppt-skills","repo":"zhuyansen/awesome-codex-ppt-skills","revision":"db5dc19f4080b253b64bd0d84109e88443fe5e7c","role":"discovery catalog"},
+    {"name":"awesome-ppt-design-skills","repo":"software-ai-life/Awesome-PPT-Design-Skills","revision":"75273f06172d1b174ee4a19cec6a875377924559","role":"visual design"},
+    {"name":"ppt-master","repo":"hugohe3/ppt-master","revision":"a75f83209f125be8fc57b213def55fb6bdff04d0","role":"editable rendering and templates"},
+    {"name":"presentation-agent-skills","repo":"hiamberhuang/presentation-agent-skills","revision":"9e868af4104d1c07828701d4c36486bfa3ff75d7","role":"storytelling, visual direction and QA"},
+    {"name":"anthropic-pptx","repo":"anthropics/skills","revision":"719bc4d770751e89b8937629f83a2f87bcdef070","role":"office file creation and editing","skill_path":"skills/pptx"},
+    {"name":"codex-ppt-skill","repo":"ningzimu/codex-ppt-skill","revision":"781c3cc1a29fe91bda3392b684d104a13342dace","role":"image-first slide workflow"}
+  ]
+}
