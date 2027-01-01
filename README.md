@@ -1,38 +1,51 @@
-# Slide Pro Fikri v3 — Visual Transformation + AI Icon Studio
+# Slide Pro Fikri v4 — Keynote Corporate + AI Icon Studio
 
-**Turn amateur slides into a polished, editable designer-led PowerPoint.** New in v3: original, custom AI-generated icons tailored to your presentation's visual language, with transparent cutouts and real PPTX embedding.
+**Transform amateur slides into polished, editable, designer-led business presentations.** v4 includes a default Apple-inspired corporate design system: generous whitespace, modern Inter typography with exact semantic roles, neutral graphite surfaces and one restrained brand accent, original AI icons and honest native charts.
 
-[Download v3 complete skill](Slide_Pro_Fikri_v3.zip) · [Read v3 skill](SKILL-v3.md) · [AI Icon Studio workflow](AI-Icon-Studio.md) · [Verification](VERIFICATION-v3.md)
+[Download complete v4 skill](Slide_Pro_Fikri_v4.zip) · [Read v4 workflow](SKILL-v4.md) · [Design & typography](Keynote-Corporate-Design.md) · [Verification](VERIFICATION-v4.md)
 
-![Original generic AI-generated icon family](ai-icon-atlas-preview.png)
+![Seven editable generic Keynote Corporate layouts](keynote-corporate-preview.png)
 
-## How to use
+## Try it
 
-Download and unzip the [complete v3 package](Slide_Pro_Fikri_v3.zip). Copy the full `slide-pro-fikri/skills/slide-pro-fikri` directory into your agent's skills directory (Codex usually `~/.codex/skills/slide-pro-fikri`). The full package also includes the original independent workflow, pinned MIT [Custom Icons Skill](https://github.com/JKc66/custom-icons-skill), license, tools, examples and validation scripts.
+[Editable seven-layout template (.pptx)](Keynote-Corporate-Template.pptx) · [Rendered preview (.pdf)](Keynote-Corporate-Template.pdf) · [Inter font pack with OFL license](Inter_Fonts_OFL.zip)
 
-> Use $slide-pro-fikri. Transform this amateur deck into a designer-quality presentation. Create high-quality original AI-generated icons as a cohesive visual family, embed them as individual picture objects, preserve all source facts, logos, speaker notes and chart data, keep text and charts editable, and show a rendered before/after comparison.
+Download and unzip [the complete v4 package](Slide_Pro_Fikri_v4.zip). Copy `slide-pro-fikri/skills/slide-pro-fikri` into your agent's skills directory. Install the supplied Inter fonts on your editing computer for the intended appearance. Text and charts remain editable; the PDF is the exact rendered reference. The PPTX does not embed its fonts.
 
-## What's new
+> Use $slide-pro-fikri. Transform this source deck into a premium Apple-inspired corporate presentation. Use Inter with functional typography roles and clear hierarchy; generate a cohesive original AI icon family; replace blurry logos only with the exact official identity. Preserve every source number, qualification, logo identity and speaker note, keep text and charts editable, then render and inspect every slide.
 
-- Semantic icon mapping and consistent visual art direction from the supplied deck.
-- Real generation through the host's [official imagegen skill](https://github.com/openai/skills/blob/main/skills/.system/imagegen/SKILL.md).
-- Transparent icon atlas slicing, trimming, normalization, PNG embedding and accessibility descriptions. The included helper prepares existing generated images; it does not itself generate images.
-- Optionally use the pinned Custom Icons Skill for raster/vector format routing and asset validation.
-- Bespoke visual transformation, native editable PowerPoint and strict content/render QA from v2 remain.
+## Design system
 
-## Verified examples
+| Role | Size / weight |
+| --- | --- |
+| Cover hero | 48 pt / Bold |
+| Slide title | 34 pt / Bold |
+| Subtitle | 19 pt / Regular |
+| Main metric | 46 pt / Bold |
+| Section/card heading | 22 pt / Bold |
+| Body | 18 pt / Regular |
+| Labels and data | 13–17 pt / Bold |
+| Captions and footnotes | 11–12 pt / Regular |
 
-16 original 3D navy-and-gold icons were generated and independently validated: 512×512 transparent PNGs with matching canvases. The workflow was applied to a real 14-slide deck; all 14 rendered, 2 native charts and 14 speaker notes retained, and strict visual-only comparison against the previous makeover passed. That private deck is **not** in the repo.
+Role-specific size ranges, reusable tokens, native JS helpers and exact font files are in the package. Use a supplied corporate brand ahead of the default palette. The typography is informed by [Apple's public legibility guidance](https://developer.apple.com/design/human-interface-guidelines/typography); independent [Inter](https://github.com/rsms/inter) is distributed under SIL OFL 1.1, not Apple's restricted font.
 
-![Earlier v2 synthetic transformation](before-after-v2.png)
+## Verified
 
-[v2 before PPTX](transformation-before-v2.pptx) · [v2 after PPTX](transformation-demo-v2.pptx) · [v2 archive](Slide_Pro_Fikri_v2.zip) · [v1 archive](Slide_Pro_Fikri.zip).
+- Seven generic native layouts: editable sample, one native chart and PDF rendered/reviewed.
+- Private fourteen-slide makeover: 16 newly generated icons, three official logo identities verified, 2 native editable charts and 14 notes. The content comparison to v3 passed.
+- Rendered PDF font resources verified Inter Regular and Bold. Client slides, figures, logos and documents remain private.
+
+## AI Icon Studio (v3 retained)
+
+[AI Icon Studio workflow](AI-Icon-Studio.md) · [Icon family example](ai-icon-atlas-preview.png) · [v3 ZIP](Slide_Pro_Fikri_v3.zip). The complete v4 archive includes the pinned MIT Custom Icons Skill, original atlas workflow and generation guidance for a capable host image tool.
+
+[Original v2 makeover](before-after-v2.png) · [v2 ZIP](Slide_Pro_Fikri_v2.zip) · [v1 ZIP](Slide_Pro_Fikri.zip).
 
 ## Full source
 
-[Git bundle v3](Slide_Pro_Fikri_v3.bundle) retains original history and seven pinned upstream Gitlinks. The browser-distributed archive includes the complete authored skill plus vendored MIT custom-icons source and license. Use:
+[Git bundle v4](Slide_Pro_Fikri_v4.bundle) contains the complete original history and seven pinned upstream Gitlinks.
 ```sh
-git clone Slide_Pro_Fikri_v3.bundle slide-pro-fikri
+git clone Slide_Pro_Fikri_v4.bundle slide-pro-fikri
 cd slide-pro-fikri
 ```
-[Pinned upstreams](upstreams.json) · [Upstream roles](UPSTREAMS.md). No blanket third-party install or API key required for local normalization or validation; actual generation requires a capable host image tool.
+[Pinned upstreams](upstreams.json) · [Upstream roles](UPSTREAMS.md). A local template render requires installed fonts and appropriate Office renderer. Actual generation requires an available image-generation tool.
